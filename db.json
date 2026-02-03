@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Yashika",
+      "Gender": "Female",
+      "email": "yashika@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "Chinnu",
+      "Gender": "Female",
+      "email": "chinnu@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "Shiva",
+      "Gender": "Male",
+      "email": "shiva@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "Tippu",
+      "Gender": "Male",
+      "email": "tippu@gmail.com"
+    },
+    {
+      "id": "5",
+      "name": "Keerthi",
+      "Gender": "Female",
+      "email": "keerthi@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "Mahi",
+      "Gender": "Male",
+      "email": "mahi@gmail.com"
+    },
+    {
+      "id": "fe99",
+      "name": "Reena",
+      "Gender": "Female",
+      "email": "reena@gmail.com"
+    }
+  ]
+}
